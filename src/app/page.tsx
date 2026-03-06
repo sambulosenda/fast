@@ -20,7 +20,7 @@ export default function Home() {
                 />
               </svg>
             </div>
-            <span className="text-[14px] font-semibold">GraceLock</span>
+            <span className="text-[14px] font-semibold">PrayGuard</span>
           </div>
           <div className="hidden items-center gap-6 text-[14px] font-normal text-[#999] sm:flex">
             <a href="#features" className="transition-colors hover:text-white">
@@ -74,7 +74,7 @@ export default function Home() {
               You Scroll
             </h1>
             <p className="mt-4 max-w-[320px] text-[14px] leading-[1.6] font-normal text-[#888]">
-              GraceLock blocks distracting apps until you complete a guided
+              PrayGuard blocks distracting apps until you complete a guided
               prayer. Pause, pray, and refocus on what matters.
             </p>
             <a
@@ -308,7 +308,7 @@ export default function Home() {
       {/* Footer */}
       <footer className="border-t border-[#1a1a1a] px-6 py-8 text-center text-xs text-[#555]">
         <p>
-          &copy; {new Date().getFullYear()} GraceLock. All rights reserved.
+          &copy; {new Date().getFullYear()} PrayGuard. All rights reserved.
         </p>
       </footer>
     </div>

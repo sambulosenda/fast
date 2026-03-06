@@ -1,7 +1,8 @@
 {
   "permissions": {
     "allow": [
-      "WebFetch(domain:getfacts.app)"
+      "WebFetch(domain:getfacts.app)",
+      "Bash(whois:*)"
     ]
   }
 }
