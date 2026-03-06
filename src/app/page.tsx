@@ -97,7 +97,7 @@ export default function Home() {
               muted
               playsInline
             >
-              <source src="/demo.mov" type="video/mp4" />
+              <source src="https://pub-d1cf84475ca944489623b13d2475f154.r2.dev/demo.mov" type="video/mp4" />
             </video>
           </div>
         </div>
