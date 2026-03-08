@@ -119,7 +119,7 @@ export default function Home() {
             </div>
             <h3 className="text-[14px] font-semibold">Choose your apps</h3>
             <p className="mt-2 text-[12px] leading-[1.5] font-normal text-[#888]">
-              Select the apps that distract you most — social media, games, news, anything.
+              Select the apps that distract you most — Instagram, TikTok, games, news, anything.
             </p>
           </div>
           <div className="text-center">
@@ -128,7 +128,7 @@ export default function Home() {
             </div>
             <h3 className="text-[14px] font-semibold">A prayer appears</h3>
             <p className="mt-2 text-[12px] leading-[1.5] font-normal text-[#888]">
-              When you try to open a blocked app, PrayGuard shows a guided prayer with scripture to center your heart.
+              Open a blocked app and PrayGuard shows a guided prayer matched to your mood — with scripture to center your heart.
             </p>
           </div>
           <div className="text-center">
@@ -137,7 +137,7 @@ export default function Home() {
             </div>
             <h3 className="text-[14px] font-semibold">Pray and unlock</h3>
             <p className="mt-2 text-[12px] leading-[1.5] font-normal text-[#888]">
-              Complete a 2-minute prayer and your apps unlock. Every minute of prayer gives you 15 minutes of access.
+              Complete a 2-minute prayer and your apps unlock. The longer you pray, the longer they stay unlocked.
             </p>
           </div>
         </div>
@@ -164,25 +164,37 @@ export default function Home() {
               </svg>
             </div>
             <div>
-              <h3 className="text-[13px] font-semibold">App Blocking</h3>
+              <h3 className="text-[13px] font-semibold">App Guarding</h3>
               <p className="mt-1.5 text-[12px] leading-[1.5] font-normal text-[#888]">
-                Uses iOS Screen Time to block apps you choose. They stay locked
-                until you pray — no workarounds.
+                Uses iOS Screen Time to block apps you choose. Real system-level
+                blocking — no workarounds.
               </p>
             </div>
           </div>
           <div className="flex flex-col justify-between rounded-2xl bg-[#161616] p-7 sm:col-span-2 sm:h-[338px]">
             <div>
               <h2 className="text-[28px] font-extrabold leading-[1.1] sm:text-[34px]">
-                30 guided
+                Mood-based
                 <br />
-                prayers
+                guided prayers
               </h2>
               <p className="mt-3 max-w-xs text-[13px] leading-[1.5] font-normal text-[#888]">
-                Choose from guided or topical prayers across 6 categories —
-                morning, evening, gratitude, strength, peace, and general. Each
-                includes a prompt, scripture passage, and reflection.
+                Choose how you feel — anxious, grateful, weary, joyful, angry,
+                lonely, hopeful, or lost. Get AI-personalized prayers matched to
+                your mood, plus 40+ curated fallback prayers across 6
+                categories. Each includes scripture and haptic feedback when
+                complete.
               </p>
+            </div>
+            <div className="mt-6 flex flex-wrap gap-2">
+              {["Anxious", "Grateful", "Weary", "Joyful", "Angry", "Lonely", "Hopeful", "Lost"].map((mood) => (
+                <span
+                  key={mood}
+                  className="rounded-full border border-[#333] px-3 py-1 text-[11px] text-[#888]"
+                >
+                  {mood}
+                </span>
+              ))}
             </div>
           </div>
         </div>
@@ -197,9 +209,10 @@ export default function Home() {
                 reading plan
               </h2>
               <p className="mt-3 max-w-xs text-[13px] leading-[1.5] font-normal text-[#888]">
-                A daily scripture reading that pairs with your prayer to unlock
-                apps. Complete the 30-day cycle, then start again — building a
-                consistent habit of time in the Word.
+                A daily scripture reading required as the second step after
+                prayer to unlock apps. Complete the 30-day cycle, then start
+                again. Tracks reading streaks and completed cycles with a
+                celebration screen at each finish.
               </p>
             </div>
           </div>
@@ -225,18 +238,42 @@ export default function Home() {
               </svg>
             </div>
             <div>
-              <h3 className="text-[13px] font-semibold">Prayer streaks</h3>
+              <h3 className="text-[13px] font-semibold">Streaks & Goals</h3>
               <p className="mt-1.5 text-[12px] leading-[1.5] font-normal text-[#888]">
-                Track your daily prayer streak, set goals of 1–5 prayers per
-                day, and watch your habit grow over time.
+                Daily prayer streak counter. Set goals of 1–5 prayers per day
+                and track progress right on the home screen.
               </p>
             </div>
           </div>
         </div>
 
-        {/* Row 3: two small cards */}
-        <div className="mt-4 grid gap-4 sm:grid-cols-2">
-          <div className="flex flex-col justify-between rounded-2xl bg-[#161616] p-7 sm:h-[200px]">
+        {/* Row 3: three small cards */}
+        <div className="mt-4 grid gap-4 sm:grid-cols-3">
+          <div className="flex flex-col justify-between rounded-2xl bg-[#161616] p-7 sm:h-[220px]">
+            <div className="mb-6">
+              <svg
+                className="h-8 w-8 text-[#888]"
+                fill="none"
+                viewBox="0 0 24 24"
+                strokeWidth={1.5}
+                stroke="currentColor"
+              >
+                <path
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  d="M3.75 13.5l10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75z"
+                />
+              </svg>
+            </div>
+            <div>
+              <h3 className="text-[13px] font-semibold">Quick Unlock</h3>
+              <p className="mt-1.5 text-[12px] leading-[1.5] font-normal text-[#888]">
+                In a rush? One-tap &ldquo;I Have Prayed&rdquo; for busy moments
+                with configurable unlock duration.
+              </p>
+            </div>
+          </div>
+          <div className="flex flex-col justify-between rounded-2xl bg-[#161616] p-7 sm:h-[220px]">
             <div className="mb-6">
               <svg
                 className="h-8 w-8 text-[#888]"
@@ -253,14 +290,14 @@ export default function Home() {
               </svg>
             </div>
             <div>
-              <h3 className="text-[13px] font-semibold">Scroll nudge</h3>
+              <h3 className="text-[13px] font-semibold">Scroll Nudge</h3>
               <p className="mt-1.5 text-[12px] leading-[1.5] font-normal text-[#888]">
-                After 15, 20, or 30 minutes of scrolling, get a gentle nudge to
-                pray again. Configurable in settings.
+                After 15, 20, or 30 minutes of scrolling, a gentle nudge
+                reminds you to pause and pray again.
               </p>
             </div>
           </div>
-          <div className="flex flex-col justify-between rounded-2xl bg-[#161616] p-7 sm:h-[200px]">
+          <div className="flex flex-col justify-between rounded-2xl bg-[#161616] p-7 sm:h-[220px]">
             <div className="mb-6">
               <svg
                 className="h-8 w-8 text-[#888]"
@@ -277,11 +314,153 @@ export default function Home() {
               </svg>
             </div>
             <div>
-              <h3 className="text-[13px] font-semibold">Daily verse</h3>
+              <h3 className="text-[13px] font-semibold">Daily Verse</h3>
               <p className="mt-1.5 text-[12px] leading-[1.5] font-normal text-[#888]">
-                A fresh verse on your home screen every day to keep scripture
-                front and center.
+                A fresh scripture quote on your home screen every day to keep
+                the Word front and center.
               </p>
+            </div>
+          </div>
+        </div>
+
+        {/* Row 4: Unlock System + Reminders */}
+        <div className="mt-4 grid gap-4 sm:grid-cols-2">
+          <div className="flex flex-col justify-between rounded-2xl bg-[#161616] p-7 sm:h-[220px]">
+            <div className="mb-6">
+              <svg
+                className="h-8 w-8 text-[#888]"
+                fill="none"
+                viewBox="0 0 24 24"
+                strokeWidth={1.5}
+                stroke="currentColor"
+              >
+                <path
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z"
+                />
+              </svg>
+            </div>
+            <div>
+              <h3 className="text-[13px] font-semibold">Unlock System</h3>
+              <p className="mt-1.5 text-[12px] leading-[1.5] font-normal text-[#888]">
+                Prayer time earns unlock time with a configurable multiplier.
+                Customize quick unlock duration, prayer multiplier, and max
+                unlock cap.
+              </p>
+            </div>
+          </div>
+          <div className="flex flex-col justify-between rounded-2xl bg-[#161616] p-7 sm:h-[220px]">
+            <div className="mb-6">
+              <svg
+                className="h-8 w-8 text-[#888]"
+                fill="none"
+                viewBox="0 0 24 24"
+                strokeWidth={1.5}
+                stroke="currentColor"
+              >
+                <path
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  d="M14.857 17.082a23.848 23.848 0 005.454-1.31A8.967 8.967 0 0118 9.75v-.7V9A6 6 0 006 9v.75a8.967 8.967 0 01-2.312 6.022c1.733.64 3.56 1.085 5.455 1.31m5.714 0a24.255 24.255 0 01-5.714 0m5.714 0a3 3 0 11-5.714 0M13.5 3H12m0 0h-1.5M12 3v1.5"
+                />
+              </svg>
+            </div>
+            <div>
+              <h3 className="text-[13px] font-semibold">Prayer Reminders</h3>
+              <p className="mt-1.5 text-[12px] leading-[1.5] font-normal text-[#888]">
+                Daily notification at your chosen time. 7 time slots from 6 AM
+                to 9 PM to gently nudge you into prayer.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        {/* Premium Features Banner */}
+        <div className="mt-12">
+          <h2 className="mb-6 text-center text-[22px] font-bold tracking-tight">
+            Premium features
+          </h2>
+          <div className="grid gap-4 sm:grid-cols-3">
+            <div className="flex flex-col justify-between rounded-2xl border border-amber-500/20 bg-[#161616] p-7 sm:h-[260px]">
+              <div className="mb-6">
+                <svg
+                  className="h-8 w-8 text-amber-400"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  strokeWidth={1.5}
+                  stroke="currentColor"
+                >
+                  <path
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    d="M15 19.128a9.38 9.38 0 002.625.372 9.337 9.337 0 004.121-.952 4.125 4.125 0 00-7.533-2.493M15 19.128v-.003c0-1.113-.285-2.16-.786-3.07M15 19.128v.106A12.318 12.318 0 018.624 21c-2.331 0-4.512-.645-6.374-1.766l-.001-.109a6.375 6.375 0 0111.964-3.07M12 6.375a3.375 3.375 0 11-6.75 0 3.375 3.375 0 016.75 0zm8.25 2.25a2.625 2.625 0 11-5.25 0 2.625 2.625 0 015.25 0z"
+                  />
+                </svg>
+              </div>
+              <div>
+                <h3 className="text-[13px] font-semibold">Loved Ones Prayer Lists</h3>
+                <p className="mt-1.5 text-[12px] leading-[1.5] font-normal text-[#888]">
+                  Add people you want to pray for with a name and prayer note.
+                  They appear during your guided prayer flow. Tracks when you
+                  last prayed for each person.
+                </p>
+              </div>
+            </div>
+            <div className="flex flex-col justify-between rounded-2xl border border-amber-500/20 bg-[#161616] p-7 sm:h-[260px]">
+              <div className="mb-6">
+                <svg
+                  className="h-8 w-8 text-amber-400"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  strokeWidth={1.5}
+                  stroke="currentColor"
+                >
+                  <path
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    d="M3 13.125C3 12.504 3.504 12 4.125 12h2.25c.621 0 1.125.504 1.125 1.125v6.75C7.5 20.496 6.996 21 6.375 21h-2.25A1.125 1.125 0 013 19.875v-6.75zM9.75 8.625c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125v11.25c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 01-1.125-1.125V8.625zM16.5 4.125c0-.621.504-1.125 1.125-1.125h2.25C20.496 3 21 3.504 21 4.125v15.75c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 01-1.125-1.125V4.125z"
+                  />
+                </svg>
+              </div>
+              <div>
+                <h3 className="text-[13px] font-semibold">Prayer Journey Analytics</h3>
+                <p className="mt-1.5 text-[12px] leading-[1.5] font-normal text-[#888]">
+                  Weekly bar charts, monthly heatmap calendar, unlockable
+                  milestones. See total prayers, minutes prayed, and your
+                  longest streak at a glance.
+                </p>
+              </div>
+            </div>
+            <div className="flex flex-col justify-between rounded-2xl border border-amber-500/20 bg-[#161616] p-7 sm:h-[260px]">
+              <div className="mb-6">
+                <svg
+                  className="h-8 w-8 text-amber-400"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  strokeWidth={1.5}
+                  stroke="currentColor"
+                >
+                  <path
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    d="M9.594 3.94c.09-.542.56-.94 1.11-.94h2.593c.55 0 1.02.398 1.11.94l.213 1.281c.063.374.313.686.645.87.074.04.147.083.22.127.324.196.72.257 1.075.124l1.217-.456a1.125 1.125 0 011.37.49l1.296 2.247a1.125 1.125 0 01-.26 1.431l-1.003.827c-.293.24-.438.613-.431.992a6.759 6.759 0 010 .255c-.007.378.138.75.43.99l1.005.828c.424.35.534.954.26 1.43l-1.298 2.247a1.125 1.125 0 01-1.369.491l-1.217-.456c-.355-.133-.75-.072-1.076.124a6.57 6.57 0 01-.22.128c-.331.183-.581.495-.644.869l-.213 1.28c-.09.543-.56.941-1.11.941h-2.594c-.55 0-1.02-.398-1.11-.94l-.213-1.281c-.062-.374-.312-.686-.644-.87a6.52 6.52 0 01-.22-.127c-.325-.196-.72-.257-1.076-.124l-1.217.456a1.125 1.125 0 01-1.369-.49l-1.297-2.247a1.125 1.125 0 01.26-1.431l1.004-.827c.292-.24.437-.613.43-.992a6.932 6.932 0 010-.255c.007-.378-.138-.75-.43-.99l-1.004-.828a1.125 1.125 0 01-.26-1.43l1.297-2.247a1.125 1.125 0 011.37-.491l1.216.456c.356.133.751.072 1.076-.124.072-.044.146-.087.22-.128.332-.183.582-.495.644-.869l.214-1.281z"
+                  />
+                  <path
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"
+                  />
+                </svg>
+              </div>
+              <div>
+                <h3 className="text-[13px] font-semibold">Customization</h3>
+                <p className="mt-1.5 text-[12px] leading-[1.5] font-normal text-[#888]">
+                  Tune your experience — quick unlock duration, prayer
+                  multiplier, max unlock cap, default prayer type, and default
+                  unlock mode.
+                </p>
+              </div>
             </div>
           </div>
         </div>
@@ -326,7 +505,7 @@ export default function Home() {
             Free to start. Upgrade to unlock the full experience.
           </p>
         </div>
-        <div className="mt-12 grid gap-4 sm:grid-cols-3">
+        <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {/* Free */}
           <div className="rounded-2xl border border-[#222] bg-[#161616] p-7">
             <h3 className="text-[13px] font-semibold text-[#888]">Free</h3>
@@ -352,7 +531,7 @@ export default function Home() {
           </div>
           {/* Monthly */}
           <div className="rounded-2xl border border-[#222] bg-[#161616] p-7">
-            <h3 className="text-[13px] font-semibold text-[#888]">Premium</h3>
+            <h3 className="text-[13px] font-semibold text-[#888]">Monthly</h3>
             <p className="mt-2 text-[28px] font-extrabold">
               $4.99<span className="text-[14px] font-normal text-[#888]">/mo</span>
             </p>
@@ -363,15 +542,19 @@ export default function Home() {
               </li>
               <li className="flex items-start gap-2">
                 <span className="mt-0.5 text-amber-400">&#10003;</span>
-                Full prayer library (30 prayers)
+                Full guided prayer library
               </li>
               <li className="flex items-start gap-2">
                 <span className="mt-0.5 text-amber-400">&#10003;</span>
-                Topical prayers (6 categories)
+                Topical prayers
               </li>
               <li className="flex items-start gap-2">
                 <span className="mt-0.5 text-amber-400">&#10003;</span>
-                Custom unlock duration
+                Loved ones prayer lists
+              </li>
+              <li className="flex items-start gap-2">
+                <span className="mt-0.5 text-amber-400">&#10003;</span>
+                Custom unlock durations
               </li>
               <li className="flex items-start gap-2">
                 <span className="mt-0.5 text-amber-400">&#10003;</span>
@@ -379,11 +562,36 @@ export default function Home() {
               </li>
             </ul>
           </div>
-          {/* Lifetime */}
+          {/* Yearly */}
           <div className="relative rounded-2xl border border-amber-500/40 bg-[#161616] p-7">
             <span className="absolute -top-3 left-1/2 -translate-x-1/2 rounded-full bg-amber-500 px-3 py-0.5 text-[11px] font-semibold text-black">
-              Best Value
+              Save 33%
             </span>
+            <h3 className="text-[13px] font-semibold text-[#888]">Yearly</h3>
+            <p className="mt-2 text-[28px] font-extrabold">
+              $39.99<span className="text-[14px] font-normal text-[#888]">/yr</span>
+            </p>
+            <ul className="mt-6 space-y-3 text-[12px] leading-[1.5] text-[#888]">
+              <li className="flex items-start gap-2">
+                <span className="mt-0.5 text-amber-400">&#10003;</span>
+                Everything in Monthly
+              </li>
+              <li className="flex items-start gap-2">
+                <span className="mt-0.5 text-amber-400">&#10003;</span>
+                $3.33/mo — save $20/year
+              </li>
+              <li className="flex items-start gap-2">
+                <span className="mt-0.5 text-amber-400">&#10003;</span>
+                Emergency bypass
+              </li>
+              <li className="flex items-start gap-2">
+                <span className="mt-0.5 text-amber-400">&#10003;</span>
+                Priority support
+              </li>
+            </ul>
+          </div>
+          {/* Lifetime */}
+          <div className="rounded-2xl border border-[#222] bg-[#161616] p-7">
             <h3 className="text-[13px] font-semibold text-[#888]">Lifetime</h3>
             <p className="mt-2 text-[28px] font-extrabold">
               $99.99<span className="text-[14px] font-normal text-[#888]"> once</span>
