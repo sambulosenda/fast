@@ -28,7 +28,7 @@ export default function Home() {
             <h1 className="text-[40px] font-extrabold leading-[1.05] tracking-tight sm:text-[52px]">
               Pray Before
               <br />
-              You Scroll
+              You Open
             </h1>
             <p className="mt-4 max-w-[320px] text-[14px] leading-[1.6] font-normal text-[#888]">
               PrayGuard locks your distracting apps until you complete a
@@ -379,7 +379,7 @@ export default function Home() {
         <div className="mt-10 grid gap-6 sm:grid-cols-2">
           <TestimonialCard
             stars={5}
-            quote="This app has genuinely changed my daily routine. Instead of mindlessly scrolling, I start with prayer."
+            quote="This app has genuinely changed my daily routine. Instead of mindlessly opening apps, I start with prayer."
             author="Sarah M."
           />
           <TestimonialCard
